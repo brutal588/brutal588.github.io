@@ -1,0 +1,38 @@
+/* Character profiles share the current bookish page and Gallery image records. */
+.reading-page-trial.reader-oc-page .post-header { margin-bottom: 12px; }
+.reading-page-trial.reader-oc-page .post-body .oc-context { margin: 0 0 20px; color: var(--reader-muted); font: 14px/1.8 var(--reader-sans); }
+.reading-page-trial.reader-oc-page .oc-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 32px; }
+.reading-page-trial.reader-oc-page .post-body .oc-intro p { margin: 0 0 16px; }
+.reading-page-trial.reader-oc-page .post-body .oc-lead { font-size: 22px; line-height: 1.7; }
+.reading-page-trial.reader-oc-page .oc-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; margin: 24px 0; font-family: var(--reader-sans); }
+.reading-page-trial.reader-oc-page .oc-facts div { min-width: 0; }
+.reading-page-trial.reader-oc-page .oc-facts dt { color: var(--reader-muted); font-size: 14px; }
+.reading-page-trial.reader-oc-page .oc-facts dd { margin: 2px 0 0; font-size: 16px; }
+.reading-page-trial.reader-oc-page .post-body .oc-quote { padding: 0; margin: 24px 0 0; border: 0; color: var(--reader-ink); font-size: 21px; }
+.reading-page-trial.reader-oc-page .oc-cover .gallery-image-link { aspect-ratio: 1; background: transparent; }
+.reading-page-trial.reader-oc-page .post-body .oc-design { margin: 24px 0 28px; padding: 16px 0; border-top: 1px solid var(--reader-line); border-bottom: 1px solid var(--reader-line); font: 16px/1.8 var(--reader-sans); }
+.reading-page-trial.reader-oc-page .oc-design summary { cursor: pointer; width: fit-content; font-weight: 700; text-decoration: underline; text-underline-offset: .25em; }
+.reading-page-trial.reader-oc-page .oc-design summary:hover { text-decoration-thickness: 3px; }
+.reading-page-trial.reader-oc-page .post-body .oc-design ul { margin: 16px 0; }
+.reading-page-trial.reader-oc-page .post-body .oc-design p { margin: 12px 0 0; }
+.reading-page-trial.reader-oc-page .post-body .oc-artwork > .gallery-section-heading h2 { margin: 0; font-size: 27px; }
+.reading-page-trial.reader-oc-page .post-body .oc-artwork .gallery-section h3 { margin: 0; font: 600 22px/1.5 var(--reader-serif); }
+.reading-page-trial.reader-oc-page .oc-artwork .gallery-subcollections { margin: 0 0 20px; }
+.reading-page-trial.reader-oc-page .oc-artwork [id] { scroll-margin-top: 24px; }
+.reading-page-trial.reader-oc-page .oc-directory { display: grid; gap: 32px; }
+.reading-page-trial.reader-oc-page .oc-directory-item { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; align-items: center; }
+.reading-page-trial.reader-oc-page .post-body .oc-directory-image { display: block; border: 0; }
+.reading-page-trial.reader-oc-page .oc-directory-image img { display: block; width: 100%; height: 220px; margin: 0; object-fit: contain; }
+.reading-page-trial.reader-oc-page .post-body .oc-directory-item h2 { margin: 0 0 12px; font: 700 28px/1.4 var(--reader-serif); }
+.reading-page-trial.reader-oc-page .post-body .oc-directory-item p { margin: 0; }
+@media (max-width: 699px) {
+  .reading-page-trial.reader-oc-page .oc-intro { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .reading-page-trial.reader-oc-page .oc-cover { grid-row: 1; max-width: 280px; width: 100%; margin: 0 auto; }
+  .reading-page-trial.reader-oc-page .post-body .oc-lead { font-size: 21px; }
+  .reading-page-trial.reader-oc-page .oc-directory-item { grid-template-columns: 140px minmax(0, 1fr); gap: 20px; }
+  .reading-page-trial.reader-oc-page .oc-directory-image img { height: 160px; }
+}
+@media (max-width: 399px) {
+  .reading-page-trial.reader-oc-page .oc-directory-item { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .reading-page-trial.reader-oc-page .oc-directory-image img { height: 220px; }
+}

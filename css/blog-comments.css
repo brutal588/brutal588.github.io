@@ -1,0 +1,151 @@
+/* Keep the existing theme's translucent background and rounded cards. */
+.blog-comments {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* Match the post's 25px outer inset and 40px inner spacing on desktop. */
+#giscus-comments.blog-comments {
+  box-sizing: border-box;
+  margin: 12px 25px 0;
+  padding: 32px 40px 36px;
+  border-radius: 20px;
+}
+
+#giscus-comments > h2 {
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.blog-comments .comment-hint,
+.blog-comments .comment-archive-link {
+  font-size: .95rem;
+  color: inherit;
+  opacity: .8;
+  line-height: 1.8;
+}
+
+.blog-comments > .comment-hint {
+  margin: 0 0 24px;
+}
+
+.blog-comments .giscus {
+  min-height: 8rem;
+  width: 100%;
+}
+
+.blog-comments .giscus-frame {
+  display: block;
+  width: 100%;
+}
+
+.blog-comments .legacy-comments {
+  margin-top: 2rem;
+  padding-top: 20px;
+  border-top: 1px solid rgba(128, 128, 128, .2);
+}
+
+.blog-comments .legacy-comments summary {
+  box-sizing: border-box;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 12px;
+  line-height: 1.6;
+}
+
+.blog-comments .legacy-comments summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.blog-comments .legacy-comments > .comment-hint {
+  margin: 12px 0 16px;
+}
+
+.blog-comments .legacy-comment-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.blog-comments .legacy-comment {
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(128, 128, 128, .2);
+}
+
+.blog-comments .legacy-comment:last-child {
+  border-bottom: 0;
+}
+
+.blog-comments .legacy-comment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  align-items: baseline;
+  line-height: 1.6;
+}
+
+.blog-comments .legacy-comment-meta time {
+  font-size: .875rem;
+  opacity: .7;
+}
+
+.blog-comments .legacy-comment-body {
+  margin-top: 10px;
+  line-height: 1.85;
+}
+
+.blog-comments .legacy-comment-body p {
+  margin: .5rem 0;
+}
+
+.blog-comments .legacy-comment-body > :last-child {
+  margin-bottom: 0;
+}
+
+.blog-comments .legacy-comment-body img {
+  max-width: 100%;
+  height: auto;
+}
+
+.blog-comments .legacy-comment-body pre {
+  overflow-x: auto;
+}
+
+.blog-comments .legacy-comment .legacy-comment-list {
+  margin: 16px 0 0 4px;
+  padding-left: 20px;
+  border-left: 2px solid rgba(128, 128, 128, .2);
+}
+
+.blog-comments .comment-archive-link {
+  margin: 24px 0 0;
+}
+
+.legacy-comments-archive section {
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 991px) {
+  #giscus-comments.blog-comments {
+    margin: 10px 0 0;
+    padding: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  #giscus-comments.blog-comments {
+    margin-top: 8px;
+    padding: 24px 18px;
+  }
+
+  .blog-comments .legacy-comments summary {
+    padding: 10px 12px;
+  }
+
+  .blog-comments .legacy-comment .legacy-comment-list {
+    margin-left: 0;
+    padding-left: 12px;
+  }
+}

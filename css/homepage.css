@@ -1,0 +1,150 @@
+/* The homepage and its existing pagination share the reading-page masthead. */
+.reading-page-trial.reader-home-page .content-wrap { overflow: hidden; }
+.reading-page-trial.reader-home-page .content.index {
+  margin: 0;
+  padding: 0;
+}
+.reading-page-trial.reader-home-page article.post-block {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 28px 48px 24px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  opacity: 1 !important;
+  transform: none !important;
+}
+.reading-page-trial.reader-home-page article.post-block + article.post-block {
+  margin-top: 0;
+  border-top: 1px solid var(--reader-line);
+}
+.reading-page-trial.reader-home-page .post-header { margin-bottom: 14px; opacity: 1 !important; transform: none !important; }
+.reading-page-trial.reader-home-page .post-title {
+  font-size: 27px;
+  line-height: 1.5;
+  text-align: left;
+}
+.reading-page-trial.reader-home-page .post-title-link {
+  color: var(--reader-ink);
+  border: 0;
+  text-decoration: none;
+}
+.reading-page-trial.reader-home-page .post-title-link:hover { color: var(--reader-link); }
+.reading-page-trial.reader-home-page .post-title-link::before,
+.reading-page-trial.reader-home-page .post-title-link::after { display: none; }
+.reading-page-trial.reader-home-page .post-meta { margin-top: 10px; }
+.reading-page-trial.reader-home-page .post-body {
+  color: var(--reader-muted);
+  font: 16px/1.85 var(--reader-sans);
+  opacity: 1 !important;
+  transform: none !important;
+}
+.reading-page-trial.reader-home-page .post-body .reader-home-summary { margin: 0 0 10px; }
+.reading-page-trial.reader-home-page .post-body .reader-home-more {
+  display: inline-block;
+  padding: 3px 0;
+  border: 0;
+  color: var(--reader-link);
+  font: 600 14px/1.75 var(--reader-sans);
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .28em;
+}
+.reading-page-trial.reader-home-page .post-body .reader-home-more:hover,
+.reading-page-trial.reader-home-page .post-body .reader-home-more:focus-visible { color: var(--reader-accent); text-decoration-thickness: 3px; }
+.reading-page-trial.reader-home-page .pagination {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 18px 48px 24px;
+  border-top: 1px solid var(--reader-line);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  text-align: left;
+  font: 14px/2.2 var(--reader-sans);
+}
+.reading-page-trial.reader-home-page .pagination .page-number,
+.reading-page-trial.reader-home-page .pagination .extend { border: 0; border-radius: 4px; }
+.reading-page-trial.reader-home-page .pagination .current { color: white; background: var(--reader-link); }
+.reading-page-trial.reader-home-page .pagination a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; font-weight: 600; }
+.reading-page-trial.reader-home-page .pagination a:hover,
+.reading-page-trial.reader-home-page .pagination a:focus-visible { text-decoration-thickness: 3px; }
+.reading-page-trial.reader-home-page .reader-home-about {
+  align-self: start;
+  box-sizing: border-box;
+  padding: 22px 16px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .98);
+  box-shadow: 0 1px 3px rgba(34, 42, 52, .08);
+  text-align: center;
+}
+.reading-page-trial.reader-home-page .reader-home-about .site-author { opacity: 1 !important; transform: none !important; }
+.reading-page-trial.reader-home-page .reader-home-about .site-author-image {
+  box-sizing: border-box;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 12px;
+  padding: 0;
+  border: 1px solid var(--reader-line);
+  border-radius: 50%;
+  object-fit: cover;
+}
+.reading-page-trial.reader-home-page .reader-home-about .site-author-name { margin: 0 0 9px; color: var(--reader-ink); font: 600 17px/1.6 var(--reader-serif); }
+.reading-page-trial.reader-home-page .reader-home-about .site-description { margin: 0; color: #999; font: 14px/1.85 var(--reader-sans); }
+.reading-page-trial.reader-home-page .reader-home-about .links-of-author {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  gap: 0 8px;
+  width: 190px;
+  max-width: 100%;
+  margin: 12px auto 0;
+  opacity: 1 !important;
+  transform: none !important;
+  text-align: center;
+}
+.reading-page-trial.reader-home-page .reader-home-about .links-of-author-item { display: block; width: auto; margin: 0; padding: 0; }
+.reading-page-trial.reader-home-page .reader-home-about .links-of-author a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 2px 0;
+  border: 0;
+  color: var(--reader-muted);
+  font: 14px/1.75 var(--reader-sans);
+  white-space: nowrap;
+}
+.reading-page-trial.reader-home-page .reader-home-about .links-of-author a:hover { color: var(--reader-link); background: transparent; }
+.reading-page-trial.reader-home-page .reader-home-about .links-of-author a::before { display: none; }
+.reading-page-trial.reader-home-page .reader-home-about .links-of-author i { width: 1em; margin: 0; text-align: center; }
+.reading-page-trial.reader-home-page .reader-home-music { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--reader-line); }
+.reading-page-trial.reader-home-page .reader-home-player { width: 208px; height: 52px; max-width: 100%; margin: 0 auto; }
+.reading-page-trial.reader-home-page .reader-home-player iframe {
+  display: block;
+  width: 208px;
+  height: 52px;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+}
+@media (min-width: 1150px) {
+  .reading-page-trial.reader-home-page.reader-home-with-author .header { max-width: 1080px; }
+  .reading-page-trial.reader-home-page.reader-home-with-author .main-inner { display: grid; grid-template-columns: minmax(0, 816px) 240px; gap: 24px; max-width: 1080px; }
+  .reading-page-trial.reader-home-page.reader-home-with-author .footer-inner { max-width: 1080px; }
+}
+@media (max-width: 1149px) {
+  .reading-page-trial.reader-home-page .reader-home-about { display: none; }
+}
+@media (max-width: 767px) {
+  .reading-page-trial.reader-home-page article.post-block { padding: 24px 20px 22px; }
+  .reading-page-trial.reader-home-page .post-title { font-size: 23px; line-height: 1.55; }
+  .reading-page-trial.reader-home-page .post-header { margin-bottom: 12px; }
+  .reading-page-trial.reader-home-page .post-meta { gap: 4px 9px; font-size: 12px; }
+  .reading-page-trial.reader-home-page .pagination { padding: 16px 20px 22px; }
+}

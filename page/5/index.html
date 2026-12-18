@@ -18,7 +18,7 @@
 
 <script id="hexo-configurations">
     var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"brutal588.github.io","root":"/","scheme":"Gemini","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":true,"show_result":true,"style":"default"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":true,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"valine","storage":true,"lazyload":false,"nav":null,"activeClass":"valine"},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"path":"search.xml"};
+    var CONFIG = {"hostname":"brutal588.github.io","root":"/","scheme":"Gemini","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":true,"show_result":true,"style":"default"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":true,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"giscus","storage":true,"lazyload":false,"nav":null,"activeClass":"giscus"},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"path":"search.xml"};
   </script>
 
   <meta name="description" content="希望明天是个好天气。">
@@ -43,7 +43,7 @@
     lang   : 'en'
   };
 </script>
-
+<link rel="stylesheet" href="/css/blog-comments.css">
   <title>301 kennel</title>
   
 
@@ -75,10 +75,10 @@
   </style>
 </noscript>
 
-</head>
+<link rel="stylesheet" href="/css/reading-page.css" data-reading-page-style="1"><link rel="stylesheet" href="/css/homepage.css" data-bookish-home-style="1"></head>
 
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
+<body itemscope itemtype="http://schema.org/WebPage" class="reading-page-trial reader-home-page reader-home-with-author" data-reading-page-trial="1" data-reading-nav-version="4" data-bookish-home="1" data-bookish-home-version="4">
+  <div class="container">
     <div class="headband"></div>
 
     <header class="header" itemscope itemtype="http://schema.org/WPHeader">
@@ -111,53 +111,8 @@
 
 
 
-<nav class="site-nav">
-  <ul id="menu" class="main-menu menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a>
-
-  </li>
-        <li class="menu-item menu-item-about">
-
-    <a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a>
-
-  </li>
-        <li class="menu-item menu-item-tags">
-
-    <a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags</a>
-
-  </li>
-        <li class="menu-item menu-item-categories">
-
-    <a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>Categories</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a>
-
-  </li>
-        <li class="menu-item menu-item-friend-links">
-
-    <a href="/links/" rel="section"><i class="fa fa-link fa-fw"></i>Friend links</a>
-
-  </li>
-        <li class="menu-item menu-item-digital-product">
-
-    <a href="/product/" rel="section"><i class="fa fa-coffee fa-fw"></i>Digital product</a>
-
-  </li>
-        <li class="menu-item menu-item-words">
-
-    <a href="/words/" rel="section"><i class="fa fa-crow fa-fw"></i>Words</a>
-
-  </li>
-      <li class="menu-item menu-item-search">
-        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>Search
-        </a>
-      </li>
-  </ul>
+<nav class="site-nav" aria-label="Main navigation">
+  <ul id="menu" class="main-menu menu"><li class="menu-item reader-nav-group"><details class="reader-nav-dropdown"><summary class="reader-nav-trigger" aria-controls="reader-contents-panel"><span class="reader-nav-label">Contents</span><span class="reader-nav-chevron" aria-hidden="true"></span></summary><ul class="reader-nav-panel" id="reader-contents-panel"><li><a href="/">All posts</a></li><li><a href="/categories/">Categories</a></li><li><a href="/archives/">Archives</a></li><li><a href="/tags/">Tags</a></li></ul></details></li><li class="menu-item reader-nav-group"><details class="reader-nav-dropdown"><summary class="reader-nav-trigger" aria-controls="reader-gallery-panel"><span class="reader-nav-label">Gallery</span><span class="reader-nav-chevron" aria-hidden="true"></span></summary><ul class="reader-nav-panel" id="reader-gallery-panel"><li><a href="/gallery/">Overview</a></li><li><a href="/gallery/photos/">Photos</a></li><li><a href="/gallery/drawings/">Drawings</a></li><li><a href="/gallery/gifts/">From friends</a></li><li><a href="/gallery/commissions/">Commissions</a></li></ul></details></li><li class="menu-item reader-nav-group"><details class="reader-nav-dropdown"><summary class="reader-nav-trigger" aria-controls="reader-oc-panel"><span class="reader-nav-label">Grag</span><span class="reader-nav-chevron" aria-hidden="true"></span></summary><ul class="reader-nav-panel" id="reader-oc-panel"><li><a href="/grag/">Characters</a></li><li><a href="/categories/图册-oc/">OC archive</a></li><li><a href="/product/">Digital product</a></li></ul></details></li><li class="menu-item reader-nav-group"><details class="reader-nav-dropdown"><summary class="reader-nav-trigger" aria-controls="reader-about-panel"><span class="reader-nav-label">About</span><span class="reader-nav-chevron" aria-hidden="true"></span></summary><ul class="reader-nav-panel" id="reader-about-panel"><li><a href="/about/">About</a></li><li><a href="/2021/03/02/20210302/">Site notes</a></li><li><a href="/links/">Friend links</a></li></ul></details></li><li class="menu-item reader-nav-leaf"><a href="/words/"><span class="reader-nav-label">Words</span></a></li><li class="menu-item menu-item-search"><button class="popup-trigger reader-search-trigger" type="button"><span class="reader-nav-label">Search</span></button></li></ul>
 </nav>
 
 
@@ -169,13 +124,11 @@
     <i class="fa fa-search"></i>
   </span>
   <div class="search-input-container">
-    <input autocomplete="off" autocapitalize="off"
-           placeholder="Searching..." spellcheck="false"
-           type="search" class="search-input">
+    <input autocomplete="off" autocapitalize="off" placeholder="Search posts…" spellcheck="false" type="search" class="search-input" aria-label="Search posts">
   </div>
-  <span class="popup-btn-close">
+  <button type="button" class="popup-btn-close reader-search-close" aria-label="Close search">
     <i class="fa fa-times-circle"></i>
-  </span>
+  </button>
 </div>
 <div id="search-result">
   <div id="no-result">
@@ -206,7 +159,7 @@
       
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+  <article itemscope itemtype="http://schema.org/Article" class="post-block reader-home-entry" lang="en">
     <link itemprop="mainEntityOfPage" href="https://brutal588.github.io/2023/08/14/%E5%A4%8F%E5%A4%A9%E5%A4%8F%E5%A4%A9%E8%BF%98%E6%B2%A1%E8%BF%87%E5%8E%BB/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -224,89 +177,20 @@
             <a href="/2023/08/14/%E5%A4%8F%E5%A4%A9%E5%A4%8F%E5%A4%A9%E8%BF%98%E6%B2%A1%E8%BF%87%E5%8E%BB/" class="post-title-link" itemprop="url">夏天夏天还没过去</a>
         </h2>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-08-14 15:48:59" itemprop="dateCreated datePublished" datetime="2023-08-14T15:48:59+08:00">2023-08-14</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-04-29 14:26:50" itemprop="dateModified" datetime="2024-04-29T14:26:50+08:00">2024-04-29</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+        <div class="post-meta"><time itemprop="dateCreated datePublished" datetime="2023-08-14T15:48:59+08:00">2023年8月14日</time><span class="reader-meta-divider" aria-hidden="true">·</span><span itemprop="about" itemscope itemtype="http://schema.org/Thing">
                   <a href="/categories/%E6%9D%82%E8%B0%88/" itemprop="url" rel="index"><span itemprop="name">杂谈</span></a>
-                </span>
-            </span>
-
-          
-  
-  <span class="post-meta-item">
-    
-      <span class="post-meta-item-icon">
-        <i class="far fa-comment"></i>
-      </span>
-      <span class="post-meta-item-text">Valine: </span>
-    
-    <a title="valine" href="/2023/08/14/%E5%A4%8F%E5%A4%A9%E5%A4%8F%E5%A4%A9%E8%BF%98%E6%B2%A1%E8%BF%87%E5%8E%BB/#valine-comments" itemprop="discussionUrl">
-      <span class="post-comments-count valine-comment-count" data-xid="/2023/08/14/%E5%A4%8F%E5%A4%A9%E5%A4%8F%E5%A4%A9%E8%BF%98%E6%B2%A1%E8%BF%87%E5%8E%BB/" itemprop="commentCount"></span>
-    </a>
-  </span>
-  
-  <br>
-            <span class="post-meta-item" title="Symbols count in article">
-              <span class="post-meta-item-icon">
-                <i class="far fa-file-word"></i>
-              </span>
-                <span class="post-meta-item-text">Symbols count in article: </span>
-              <span>2.3k</span>
-            </span>
-            <span class="post-meta-item" title="Reading time">
-              <span class="post-meta-item-icon">
-                <i class="far fa-clock"></i>
-              </span>
-                <span class="post-meta-item-text">Reading time &asymp;</span>
-              <span>2 mins.</span>
-            </span>
-
-        </div>
+                </span></div>
       </header>
 
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>好久不见——发一条半死不活的存活记录。</p>
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2023/08/14/%E5%A4%8F%E5%A4%A9%E5%A4%8F%E5%A4%A9%E8%BF%98%E6%B2%A1%E8%BF%87%E5%8E%BB/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
+    <div class="post-body" itemprop="articleBody"><p class="reader-home-summary">好久不见——发一条半死不活的存活记录。</p><a class="reader-home-more" href="/2023/08/14/%E5%A4%8F%E5%A4%A9%E5%A4%8F%E5%A4%A9%E8%BF%98%E6%B2%A1%E8%BF%87%E5%8E%BB/">Read more</a></div>
 
     
     
     
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
+      
   </article>
   
   
@@ -315,7 +199,7 @@
       
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+  <article itemscope itemtype="http://schema.org/Article" class="post-block reader-home-entry" lang="en">
     <link itemprop="mainEntityOfPage" href="https://brutal588.github.io/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -333,90 +217,20 @@
             <a href="/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/" class="post-title-link" itemprop="url">久远的图片堆积202210-202305</a>
         </h2>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-05-20 13:16:22" itemprop="dateCreated datePublished" datetime="2023-05-20T13:16:22+08:00">2023-05-20</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-04-29 14:26:50" itemprop="dateModified" datetime="2024-04-29T14:26:50+08:00">2024-04-29</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+        <div class="post-meta"><time itemprop="dateCreated datePublished" datetime="2023-05-20T13:16:22+08:00">2023年5月20日</time><span class="reader-meta-divider" aria-hidden="true">·</span><span itemprop="about" itemscope itemtype="http://schema.org/Thing">
                   <a href="/categories/%E5%9B%BE%E5%86%8C/" itemprop="url" rel="index"><span itemprop="name">图册</span></a>
-                </span>
-            </span>
-
-          
-  
-  <span class="post-meta-item">
-    
-      <span class="post-meta-item-icon">
-        <i class="far fa-comment"></i>
-      </span>
-      <span class="post-meta-item-text">Valine: </span>
-    
-    <a title="valine" href="/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/#valine-comments" itemprop="discussionUrl">
-      <span class="post-comments-count valine-comment-count" data-xid="/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/" itemprop="commentCount"></span>
-    </a>
-  </span>
-  
-  <br>
-            <span class="post-meta-item" title="Symbols count in article">
-              <span class="post-meta-item-icon">
-                <i class="far fa-file-word"></i>
-              </span>
-                <span class="post-meta-item-text">Symbols count in article: </span>
-              <span>525</span>
-            </span>
-            <span class="post-meta-item" title="Reading time">
-              <span class="post-meta-item-icon">
-                <i class="far fa-clock"></i>
-              </span>
-                <span class="post-meta-item-text">Reading time &asymp;</span>
-              <span>1 mins.</span>
-            </span>
-
-        </div>
+                </span></div>
       </header>
 
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>去年10月的更新之后就没有更过图片了于是一口气放一下稿之外的乱七八糟涂鸦以及约到的图图等等</p>
-<img src="/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/IMG_1901.PNG" alt="前一阵rf4s打折于是玩了一下(最近去海拉鲁了...)" style="zoom:28%;">
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
+    <div class="post-body" itemprop="articleBody"><p class="reader-home-summary">去年10月的更新之后就没有更过图片了于是一口气放一下稿之外的乱七八糟涂鸦以及约到的图图等等</p><a class="reader-home-more" href="/2023/05/20/%E4%B9%85%E8%BF%9C%E7%9A%84%E6%B6%82%E9%B8%A6%E5%A0%86%E7%A7%AF202210-202305/">Read more</a></div>
 
     
     
     
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
+      
   </article>
   
   
@@ -425,7 +239,7 @@
       
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+  <article itemscope itemtype="http://schema.org/Article" class="post-block reader-home-entry" lang="en">
     <link itemprop="mainEntityOfPage" href="https://brutal588.github.io/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -443,90 +257,20 @@
             <a href="/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/" class="post-title-link" itemprop="url">迟来60年的beatlemania</a>
         </h2>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-05-19 18:15:23" itemprop="dateCreated datePublished" datetime="2023-05-19T18:15:23+08:00">2023-05-19</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-04-29 14:26:50" itemprop="dateModified" datetime="2024-04-29T14:26:50+08:00">2024-04-29</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+        <div class="post-meta"><time itemprop="dateCreated datePublished" datetime="2023-05-19T18:15:23+08:00">2023年5月19日</time><span class="reader-meta-divider" aria-hidden="true">·</span><span itemprop="about" itemscope itemtype="http://schema.org/Thing">
                   <a href="/categories/%E6%9D%82%E8%B0%88/" itemprop="url" rel="index"><span itemprop="name">杂谈</span></a>
-                </span>
-            </span>
-
-          
-  
-  <span class="post-meta-item">
-    
-      <span class="post-meta-item-icon">
-        <i class="far fa-comment"></i>
-      </span>
-      <span class="post-meta-item-text">Valine: </span>
-    
-    <a title="valine" href="/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/#valine-comments" itemprop="discussionUrl">
-      <span class="post-comments-count valine-comment-count" data-xid="/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/" itemprop="commentCount"></span>
-    </a>
-  </span>
-  
-  <br>
-            <span class="post-meta-item" title="Symbols count in article">
-              <span class="post-meta-item-icon">
-                <i class="far fa-file-word"></i>
-              </span>
-                <span class="post-meta-item-text">Symbols count in article: </span>
-              <span>1.1k</span>
-            </span>
-            <span class="post-meta-item" title="Reading time">
-              <span class="post-meta-item-icon">
-                <i class="far fa-clock"></i>
-              </span>
-                <span class="post-meta-item-text">Reading time &asymp;</span>
-              <span>1 mins.</span>
-            </span>
-
-        </div>
+                </span></div>
       </header>
 
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>这篇博客本来应该在上个月的时候写，忘记那时候在干什么了。关于突然重新开始听披头士并狂热的听这件事。</p>
-<img src="/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/IMG_1839.PNG" alt="捏他Abbey Road" style="zoom:25%;">
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
+    <div class="post-body" itemprop="articleBody"><p class="reader-home-summary">这篇博客本来应该在上个月的时候写，忘记那时候在干什么了。关于突然重新开始听披头士并狂热的听这件事。</p><a class="reader-home-more" href="/2023/05/19/%E8%BF%9F%E6%9D%A560%E5%B9%B4%E7%9A%84beatlemania/">Read more</a></div>
 
     
     
     
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
+      
   </article>
   
   
@@ -535,7 +279,7 @@
       
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+  <article itemscope itemtype="http://schema.org/Article" class="post-block reader-home-entry" lang="en">
     <link itemprop="mainEntityOfPage" href="https://brutal588.github.io/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -553,90 +297,20 @@
             <a href="/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/" class="post-title-link" itemprop="url">再也不想去湖游记</a>
         </h2>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-04-08 20:58:29" itemprop="dateCreated datePublished" datetime="2023-04-08T20:58:29+08:00">2023-04-08</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-04-29 14:26:50" itemprop="dateModified" datetime="2024-04-29T14:26:50+08:00">2024-04-29</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+        <div class="post-meta"><time itemprop="dateCreated datePublished" datetime="2023-04-08T20:58:29+08:00">2023年4月8日</time><span class="reader-meta-divider" aria-hidden="true">·</span><span itemprop="about" itemscope itemtype="http://schema.org/Thing">
                   <a href="/categories/%E6%9D%82%E8%B0%88/" itemprop="url" rel="index"><span itemprop="name">杂谈</span></a>
-                </span>
-            </span>
-
-          
-  
-  <span class="post-meta-item">
-    
-      <span class="post-meta-item-icon">
-        <i class="far fa-comment"></i>
-      </span>
-      <span class="post-meta-item-text">Valine: </span>
-    
-    <a title="valine" href="/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/#valine-comments" itemprop="discussionUrl">
-      <span class="post-comments-count valine-comment-count" data-xid="/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/" itemprop="commentCount"></span>
-    </a>
-  </span>
-  
-  <br>
-            <span class="post-meta-item" title="Symbols count in article">
-              <span class="post-meta-item-icon">
-                <i class="far fa-file-word"></i>
-              </span>
-                <span class="post-meta-item-text">Symbols count in article: </span>
-              <span>740</span>
-            </span>
-            <span class="post-meta-item" title="Reading time">
-              <span class="post-meta-item-icon">
-                <i class="far fa-clock"></i>
-              </span>
-                <span class="post-meta-item-text">Reading time &asymp;</span>
-              <span>1 mins.</span>
-            </span>
-
-        </div>
+                </span></div>
       </header>
 
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>周末下午临时决定跟同学去学校旁边湖溜达。</p>
-<img src="/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/IMG_20230405_125227.jpg" alt="之前回宿舍不小心带回来的小叶子" style="zoom:14%;">
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
+    <div class="post-body" itemprop="articleBody"><p class="reader-home-summary">周末下午临时决定跟同学去学校旁边湖溜达。</p><a class="reader-home-more" href="/2023/04/08/%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%83%B3%E5%8E%BB%E6%B9%96%E6%B8%B8%E8%AE%B0/">Read more</a></div>
 
     
     
     
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
+      
   </article>
   
   
@@ -645,7 +319,7 @@
       
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+  <article itemscope itemtype="http://schema.org/Article" class="post-block reader-home-entry" lang="en">
     <link itemprop="mainEntityOfPage" href="https://brutal588.github.io/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -663,90 +337,20 @@
             <a href="/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/" class="post-title-link" itemprop="url">冬眠结束</a>
         </h2>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-03-17 20:06:46" itemprop="dateCreated datePublished" datetime="2023-03-17T20:06:46+08:00">2023-03-17</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-04-29 14:26:50" itemprop="dateModified" datetime="2024-04-29T14:26:50+08:00">2024-04-29</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+        <div class="post-meta"><time itemprop="dateCreated datePublished" datetime="2023-03-17T20:06:46+08:00">2023年3月17日</time><span class="reader-meta-divider" aria-hidden="true">·</span><span itemprop="about" itemscope itemtype="http://schema.org/Thing">
                   <a href="/categories/%E6%9D%82%E8%B0%88/" itemprop="url" rel="index"><span itemprop="name">杂谈</span></a>
-                </span>
-            </span>
-
-          
-  
-  <span class="post-meta-item">
-    
-      <span class="post-meta-item-icon">
-        <i class="far fa-comment"></i>
-      </span>
-      <span class="post-meta-item-text">Valine: </span>
-    
-    <a title="valine" href="/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/#valine-comments" itemprop="discussionUrl">
-      <span class="post-comments-count valine-comment-count" data-xid="/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/" itemprop="commentCount"></span>
-    </a>
-  </span>
-  
-  <br>
-            <span class="post-meta-item" title="Symbols count in article">
-              <span class="post-meta-item-icon">
-                <i class="far fa-file-word"></i>
-              </span>
-                <span class="post-meta-item-text">Symbols count in article: </span>
-              <span>431</span>
-            </span>
-            <span class="post-meta-item" title="Reading time">
-              <span class="post-meta-item-icon">
-                <i class="far fa-clock"></i>
-              </span>
-                <span class="post-meta-item-text">Reading time &asymp;</span>
-              <span>1 mins.</span>
-            </span>
-
-        </div>
+                </span></div>
       </header>
 
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>终于还是来诈尸一下</p>
-<img src="/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/mmexport1678595004339.jpg" alt="桃花开两朵" style="zoom:15%;">
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
+    <div class="post-body" itemprop="articleBody"><p class="reader-home-summary">终于还是来诈尸一下</p><a class="reader-home-more" href="/2023/03/17/%E5%86%AC%E7%9C%A0%E7%BB%93%E6%9D%9F/">Read more</a></div>
 
     
     
     
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
+      
   </article>
   
   
@@ -755,7 +359,7 @@
 
   
   <nav class="pagination">
-    <a class="extend prev" rel="prev" href="/page/4/"><i class="fa fa-angle-left" aria-label="Previous page"></i></a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/4/">4</a><span class="page-number current">5</span><a class="page-number" href="/page/6/">6</a><span class="space">&hellip;</span><a class="page-number" href="/page/15/">15</a><a class="extend next" rel="next" href="/page/6/"><i class="fa fa-angle-right" aria-label="Next page"></i></a>
+    <a class="extend prev" rel="prev" href="/page/4/" aria-label="Previous page"><i class="fa fa-angle-left" aria-label="Previous page"></i></a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/4/">4</a><span class="page-number current" aria-current="page">5</span><a class="page-number" href="/page/6/">6</a><span class="space">&hellip;</span><a class="page-number" href="/page/15/">15</a><a class="extend next" rel="next" href="/page/6/" aria-label="Next page"><i class="fa fa-angle-right" aria-label="Next page"></i></a>
   </nav>
 
 
@@ -797,7 +401,7 @@
   <aside class="sidebar">
     <div class="sidebar-inner">
       <!--网易云插件-->
-      <iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="//music.163.com/outchain/player?type=2&id=39227591&auto=1&height=66"></iframe>
+      
 
       <ul class="sidebar-nav motion-element">
         <li class="sidebar-nav-toc">
@@ -815,8 +419,7 @@
 
       <div class="site-overview-wrap sidebar-panel">
         <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-    <img class="site-author-image" itemprop="image" alt="brutal"
-      src="/images/jumpTheRope.gif">
+    <img class="site-author-image" itemprop="image" alt="brutal" src="/images/jumpTheRope.gif">
   <p class="site-author-name" itemprop="name">brutal</p>
   <div class="site-description" itemprop="description">希望明天是个好天气。</div>
 </div>
@@ -867,7 +470,24 @@
   <div id="sidebar-dimmer"></div>
 
 
-      </div>
+      <aside class="reader-home-about" aria-label="About brutal"><div class="site-author" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="brutal" src="/images/jumpTheRope.gif" loading="lazy">
+  <p class="site-author-name" itemprop="name">brutal</p>
+  <div class="site-description" itemprop="description">希望明天是个好天气。</div>
+</div><div class="links-of-author" aria-label="Links">
+      <span class="links-of-author-item">
+        <a href="mailto:dbrutal588@gmail.com" title="E-Mail → mailto:dbrutal588@gmail.com" rel="noopener" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://weibo.com/u/7375502019" title="Weibo → https:&#x2F;&#x2F;weibo.com&#x2F;u&#x2F;7375502019" rel="noopener" target="_blank"><i class="fab fa-weibo fa-fw"></i>Weibo</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://twitter.com/Brutal588" title="Twitter → https:&#x2F;&#x2F;twitter.com&#x2F;Brutal588" rel="noopener" target="_blank"><i class="fab fa-twitter fa-fw"></i>Twitter</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://www.youtube.com/channel/UC4qNEWdhVuFGAToaKBaBXvg" title="YouTube → https:&#x2F;&#x2F;www.youtube.com&#x2F;channel&#x2F;UC4qNEWdhVuFGAToaKBaBXvg" rel="noopener" target="_blank"><i class="fab fa-youtube fa-fw"></i>YouTube</a>
+      </span>
+  </div><section class="reader-home-music" aria-label="背景音乐"><div class="reader-home-player"><iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width="208" height="52" src="//music.163.com/outchain/player?type=2&id=39227591&auto=1&height=32" loading="lazy" title="背景音乐"></iframe></div></section></aside></div>
     </main>
 
     <footer class="footer">
@@ -879,7 +499,7 @@
 <div class="copyright">
   
   &copy; 2021 – 
-  <span itemprop="copyrightYear">2025</span>
+  <span itemprop="copyrightYear">2026</span>
   <span class="with-love">
     <i class="fa fa-heart"></i>
   </span>
@@ -898,7 +518,7 @@
   <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Gemini</a>
   </div>
 
-<div>
+<div class="reader-footer-notes"><div class="reader-footer-uptime">
 <span id="timeDate">载入天数...</span><span id="times">载入时分秒...</span>
 <script>
     var now = new Date();
@@ -916,12 +536,12 @@
     }
 setInterval("createtime()",250);
 </script>
-</div>
-
-<div class="theme-info">
-  <div class="powered-by"></div>
+</div> <div class="theme-info reader-footer-count">
+  
   <span class="post-count">这里挤满了79k只小猫</span>
-</div>
+</div></div>
+
+
         
 
 
@@ -980,38 +600,8 @@ setInterval("createtime()",250);
   
 
 
-<script>
-NexT.utils.loadComments(document.querySelector('#valine-comments'), () => {
-  NexT.utils.getScript('//unpkg.com/valine/dist/Valine.min.js', () => {
-    var GUEST = ['nick', 'mail', 'link'];
-    var guest = 'nick,mail';
-    guest = guest.split(',').filter(item => {
-      return GUEST.includes(item);
-    });
-    new Valine({
-      el         : '#valine-comments',
-      verify     : false,
-      notify     : false,
-      appId      : 'aKu1cNLC00MOtgwcgOlh3lL1-gzGzoHsz',
-      appKey     : '2CmjnXT0NVnkzGn89pCYEXL3',
-      placeholder: "来发条comment吧 :D\n请填写昵称和email以便收到邮件通知 owo",
-      avatar     : 'mp',
-      meta       : guest,
-      pageSize   : '10' || 10,
-      visitor    : false,
-      lang       : '' || 'zh-cn',
-      path       : location.pathname,
-      recordIP   : false,
-      serverURLs : ''
-    });
-  }, window.Valine);
-});
-</script>
 
 
 
-
-
-
-</body>
+<script src="/js/reading-page-nav.js" data-reader-nav-script="2" defer></script></body>
 </html>

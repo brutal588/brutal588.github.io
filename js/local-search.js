@@ -223,7 +223,8 @@ document.addEventListener('DOMContentLoaded', () => {
         datas = datas.filter(data => data.title).map(data => {
           data.title = data.title.trim();
           data.content = data.content ? data.content.trim().replace(/<[^>]+>/g, '') : '';
-          data.url = decodeURIComponent(data.url).replace(/\/{2,}/g, '/');
+          // Resolve results from the site root, even when searching from an article.
+          data.url = new URL(data.url, new URL(CONFIG.root, window.location.origin)).href;
           return data;
         });
         // Remove loading animation
