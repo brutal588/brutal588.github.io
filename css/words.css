@@ -1,0 +1,187 @@
+/* ==========================================================================
+   301 kennel — Static Words Chronological Timeline (/words/)
+   Aligned with Archives & Gallery G3 2-column left-year-rail rhythm
+   ========================================================================== */
+
+.reading-page-trial.reader-words-page .post-header {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--reader-line);
+}
+
+.reading-page-trial.reader-words-page .words-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 26px;
+}
+
+.reading-page-trial.reader-words-page .words-filter-btn {
+  padding: 5px 13px;
+  border: 1px solid var(--reader-line);
+  border-radius: 2px;
+  background: var(--reader-paper);
+  color: var(--reader-muted);
+  font: 500 13px/1.4 var(--reader-sans);
+  cursor: pointer;
+  transition: border-color 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+}
+
+.reading-page-trial.reader-words-page .words-filter-btn:hover {
+  border-color: var(--reader-rule-strong);
+  color: var(--reader-ink);
+}
+
+.reading-page-trial.reader-words-page .words-filter-btn.is-active {
+  border-color: var(--reader-accent);
+  color: var(--reader-kicker);
+  background: var(--reader-band);
+  font-weight: 600;
+}
+
+.reading-page-trial.reader-words-page .words-year-band {
+  display: grid;
+  grid-template-columns: 124px minmax(0, 1fr);
+  gap: 16px 32px;
+  align-items: start;
+  padding: 20px 0 28px;
+  border-top: 2px solid var(--reader-rule-strong);
+}
+
+.reading-page-trial.reader-words-page .words-year-band[hidden] {
+  display: none;
+}
+
+.reading-page-trial.reader-words-page .words-year-rail {
+  position: sticky;
+  top: 24px;
+}
+
+.reading-page-trial.reader-words-page .post-body .words-year-rail h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--reader-ink);
+  font: 700 26px/1.2 var(--reader-serif);
+}
+
+.reading-page-trial.reader-words-page .post-body .words-year-count {
+  margin: 4px 0 0;
+  color: var(--reader-subtle);
+  font: 600 11.5px/1.4 var(--reader-mono);
+  letter-spacing: 0.04em;
+}
+
+.reading-page-trial.reader-words-page .words-year-list {
+  min-width: 0;
+}
+
+.reading-page-trial.reader-words-page .words-entry {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--reader-line);
+}
+
+.reading-page-trial.reader-words-page .words-entry[hidden] {
+  display: none;
+}
+
+.reading-page-trial.reader-words-page .words-entry:first-child {
+  padding-top: 2px;
+}
+
+.reading-page-trial.reader-words-page .words-entry:last-child {
+  border-bottom: 0;
+}
+
+.reading-page-trial.reader-words-page .words-entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.reading-page-trial.reader-words-page .words-entry-meta time {
+  color: var(--reader-subtle);
+  font: 12.5px/1.5 var(--reader-mono);
+}
+
+.reading-page-trial.reader-words-page .words-entry-tag {
+  padding: 1px 7px;
+  border: 1px solid var(--reader-line);
+  border-radius: 2px;
+  background: var(--reader-band);
+  color: var(--reader-kicker);
+  font: 600 11.5px/1.5 var(--reader-sans);
+}
+
+.reading-page-trial.reader-words-page .post-body .words-entry-body p {
+  margin: 0 0 8px;
+  color: var(--reader-ink);
+  font: 16px/1.85 var(--reader-sans);
+}
+
+.reading-page-trial.reader-words-page .post-body .words-entry-body p:last-child {
+  margin-bottom: 0;
+}
+
+.reading-page-trial.reader-words-page .words-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.reading-page-trial.reader-words-page .words-images:has(> :only-child) {
+  display: block;
+}
+
+.reading-page-trial.reader-words-page .post-body .words-image-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  aspect-ratio: 4 / 3;
+  background: var(--reader-band);
+  border: 1px solid var(--reader-line);
+  border-radius: 2px;
+}
+
+.reading-page-trial.reader-words-page .words-images:has(> :only-child) .words-image-link {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: auto;
+  padding: 8px;
+}
+
+.reading-page-trial.reader-words-page .words-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  object-fit: contain;
+}
+
+.reading-page-trial.reader-words-page .words-images:has(> :only-child) .words-image-link img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 280px;
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .reading-page-trial.reader-words-page .words-year-band {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .reading-page-trial.reader-words-page .words-year-rail {
+    position: static;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+}

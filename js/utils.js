@@ -12,7 +12,11 @@ NexT.utils = {
    * Wrap images with fancybox.
    */
   wrapImageWithFancyBox: function() {
+    if (typeof window.$ !== 'function' || !window.$.fancybox) return;
     document.querySelectorAll('.post-body :not(a) > img, .post-body > img').forEach(element => {
+      if (element.hasAttribute('data-no-fancybox') || element.closest('#links, .reader-sidebar-banner, .reader-home-gallery, .oc-directory-image')) {
+        return;
+      }
       var $image = $(element);
       var imageLink = $image.attr('data-src') || $image.attr('src');
       var $imageWrapLink = $image.wrap(`<a class="fancybox fancybox.image" href="${imageLink}" itemscope itemtype="http://schema.org/ImageObject" itemprop="url"></a>`).parent('a');
@@ -24,9 +28,12 @@ NexT.utils = {
         $imageWrapLink.attr('data-fancybox', 'default').attr('rel', 'default');
       }
 
-      var imageTitle = $image.attr('title') || $image.attr('alt');
+      var imageTitle = ($image.attr('title') || $image.attr('alt') || '').trim();
+      var hasServerCaption = Boolean($imageWrapLink.closest('figure.reader-figure, .reader-inline-figure').find('.reader-figure-caption').length);
       if (imageTitle) {
-        $imageWrapLink.append(`<p class="image-caption">${imageTitle}</p>`);
+        if (!hasServerCaption) {
+          $imageWrapLink.append(`<p class="image-caption">${imageTitle}</p>`);
+        }
         // Make sure img title tag will show correctly in fancybox
         $imageWrapLink.attr('title', imageTitle).attr('data-caption', imageTitle);
       }

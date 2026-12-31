@@ -1,32 +1,43 @@
-/* Keep the existing theme's translucent background and rounded cards. */
+/* Comments & Legacy Archive — Pure White Orange-Blue + Dark Mode Harmonized */
 .blog-comments {
   text-align: left;
   overflow-wrap: anywhere;
+  color: var(--reader-ink, #171A1F);
 }
 
-/* Match the post's 25px outer inset and 40px inner spacing on desktop. */
 #giscus-comments.blog-comments {
   box-sizing: border-box;
-  margin: 12px 25px 0;
-  padding: 32px 40px 36px;
-  border-radius: 20px;
+  margin: 32px 0 0;
+  padding: 24px 0 12px;
+  border-top: 2px solid var(--reader-rule-strong, #11151B);
+  border-radius: 0;
 }
 
 #giscus-comments > h2 {
-  margin: 0 0 12px;
-  line-height: 1.5;
+  margin: 0 0 8px;
+  color: var(--reader-ink, #171A1F);
+  font: 700 20px/1.35 var(--reader-serif, Georgia, serif);
+}
+
+.blog-comments a {
+  color: var(--reader-link, #1F526B);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.blog-comments a:hover {
+  border-bottom-color: var(--reader-accent, #FD6F2F);
 }
 
 .blog-comments .comment-hint,
 .blog-comments .comment-archive-link {
-  font-size: .95rem;
-  color: inherit;
-  opacity: .8;
-  line-height: 1.8;
+  font-size: 0.875rem;
+  color: var(--reader-muted, #5C6670);
+  line-height: 1.75;
 }
 
 .blog-comments > .comment-hint {
-  margin: 0 0 24px;
+  margin: 0 0 22px;
 }
 
 .blog-comments .giscus {
@@ -42,20 +53,28 @@
 .blog-comments .legacy-comments {
   margin-top: 2rem;
   padding-top: 20px;
-  border-top: 1px solid rgba(128, 128, 128, .2);
+  border-top: 1px solid var(--reader-line, #E3E6EC);
 }
 
 .blog-comments .legacy-comments summary {
   box-sizing: border-box;
   cursor: pointer;
+  color: var(--reader-ink, #171A1F);
   font-weight: 600;
-  padding: 12px 16px;
-  border-radius: 12px;
+  padding: 10px 14px;
+  border-radius: 2px;
+  border: 1px solid var(--reader-line, #E3E6EC);
+  background: var(--reader-band, #F6F7F9);
   line-height: 1.6;
+  transition: border-color 0.14s ease;
+}
+
+.blog-comments .legacy-comments summary:hover {
+  border-color: var(--reader-rule-strong, #11151B);
 }
 
 .blog-comments .legacy-comments summary:focus-visible {
-  outline: 2px solid currentColor;
+  outline: 2px solid var(--reader-accent, #FD6F2F);
   outline-offset: 3px;
 }
 
@@ -70,8 +89,8 @@
 }
 
 .blog-comments .legacy-comment {
-  padding: 20px 0;
-  border-bottom: 1px solid rgba(128, 128, 128, .2);
+  padding: 18px 0;
+  border-bottom: 1px solid var(--reader-line, #E3E6EC);
 }
 
 .blog-comments .legacy-comment:last-child {
@@ -87,17 +106,17 @@
 }
 
 .blog-comments .legacy-comment-meta time {
-  font-size: .875rem;
-  opacity: .7;
+  font-size: 0.85rem;
+  color: var(--reader-muted, #555D66);
 }
 
 .blog-comments .legacy-comment-body {
-  margin-top: 10px;
+  margin-top: 8px;
   line-height: 1.85;
 }
 
 .blog-comments .legacy-comment-body p {
-  margin: .5rem 0;
+  margin: 0.5rem 0;
 }
 
 .blog-comments .legacy-comment-body > :last-child {
@@ -109,41 +128,37 @@
   height: auto;
 }
 
+.blog-comments .legacy-comment-body img.vemoji,
+.blog-comments .legacy-comment-body img[src*="sinajs.cn"] {
+  display: inline-block;
+  vertical-align: -3px;
+  height: 1.35em;
+  width: auto;
+  margin: 0 2px;
+}
+
 .blog-comments .legacy-comment-body pre {
   overflow-x: auto;
 }
 
 .blog-comments .legacy-comment .legacy-comment-list {
-  margin: 16px 0 0 4px;
-  padding-left: 20px;
-  border-left: 2px solid rgba(128, 128, 128, .2);
+  margin: 14px 0 0 4px;
+  padding-left: 18px;
+  border-left: 2px solid var(--reader-line, #E3E6EC);
 }
 
 .blog-comments .comment-archive-link {
-  margin: 24px 0 0;
+  margin: 22px 0 0;
 }
 
 .legacy-comments-archive section {
-  margin-bottom: 2.5rem;
-}
-
-@media (max-width: 991px) {
-  #giscus-comments.blog-comments {
-    margin: 10px 0 0;
-    padding: 28px;
-  }
+  margin-bottom: 2.4rem;
 }
 
 @media (max-width: 600px) {
-  #giscus-comments.blog-comments {
-    margin-top: 8px;
-    padding: 24px 18px;
-  }
-
   .blog-comments .legacy-comments summary {
     padding: 10px 12px;
   }
-
   .blog-comments .legacy-comment .legacy-comment-list {
     margin-left: 0;
     padding-left: 12px;
